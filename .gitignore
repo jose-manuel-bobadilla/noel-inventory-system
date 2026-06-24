@@ -1,0 +1,22 @@
+# Variables de entorno con credenciales (NUNCA versionar)
+.env
+
+# Caché de Python
+__pycache__/
+*.pyc
+
+# Entorno virtual
+venv/
+
+# Configuración local de Streamlit
+.streamlit/
+
+# Archivos temporales del editor
+tempCodeRunnerFile.py
+
+# Archivos del sistema operativo
+.DS_Store
+
+# Configuración de IDEs
+.vscode/
+.idea/
